@@ -1,5 +1,99 @@
 ---
 title: "Projet de session"
 author: "Kelly-Ann Lapierre"
-output: html_document
+date: "`r format(Sys.Date(), '%d %B %Y')`"
+output:
+  html_document:
+    theme: cosmo
+    css: style.css
+    toc: true
+    toc_float: true
+    highlight: null
 ---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, message = FALSE, warning = FALSE)
+# library(tidyverse)  # à activer quand tu en auras besoin
+```
+
+# Introduction
+
+*Une ou deux phrases pour présenter le thème général de ton projet.*
+
+# 1. Question de recherche et hypothèse
+
+## Question de recherche
+
+*Ta question, formulée clairement.*
+
+## Revue de la littérature
+
+*Résume en quelques paragraphes ce que disent 3 à 5 articles scientifiques en lien avec ta question.
+Cite tes sources (auteur, année).*
+
+## Hypothèse
+
+*Ton hypothèse, dérivée de la revue de littérature : ce que tu t'attends à observer et pourquoi.*
+
+## Outils utilisés
+
+*Pour chaque outil (Google Scholar, Zotero, Elicit, etc.) :*
+
+- **Outil :**
+- **Pourquoi je l'ai choisi :**
+- **Comment je l'ai utilisé :** (trouver des articles, organiser les sources, etc.)
+
+# 2. Collecte de données
+
+## Outil choisi
+
+*Présente l'outil (Factiva, Eureka, questionnaire en ligne, base de données ouverte, etc.).*
+
+## Démarche de collecte
+
+*Explique étape par étape comment tu as collecté tes données : mots-clés, filtres, période,
+nombre de réponses ou de documents obtenus, etc.*
+
+```{r donnees, eval=FALSE}
+# Si tes données sont dans un fichier CSV placé dans projet_session :
+# donnees <- read.csv("donnees.csv")
+# head(donnees)
+```
+
+# 3. Analyse et visualisation des données
+
+## Outil utilisé
+
+*Présente l'outil (R, Excel, Python, Tableau, etc.) et pourquoi tu l'as choisi.*
+
+## Démarche d'analyse
+
+*Explique ce que tu as fait avec les données.*
+
+```{r analyse, eval=FALSE}
+# Exemple de graphique simple :
+# hist(donnees$ma_variable, main = "Titre", xlab = "Ma variable")
+```
+
+## Résultats
+
+*Décris ce que montrent tes résultats ou tes graphiques, et dis s'ils appuient ton hypothèse.*
+
+# 4. Discussion
+
+*Explique tes choix d'outils en fonction de tes valeurs, de tes besoins et des critères vus en classe.*
+
+- **Accessibilité :**
+- **Communauté d'utilisateurs :**
+- **Popularité dans mon domaine :**
+- **Compatibilité avec d'autres outils :**
+- **Transparence et réplicabilité :**
+- **Adaptabilité et flexibilité :**
+
+## Limites et conclusion
+
+*Ce qui a bien fonctionné, ce que tu ferais autrement, et une phrase de conclusion.*
+
+# Références
+
+*Liste de tes sources.*

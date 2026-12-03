@@ -1,0 +1,140 @@
+/* ====== PALETTE (change ces couleurs pour personnaliser) ====== */
+:root {
+  --fond: #FAF6F0;        /* crème */
+  --texte: #2E2A2B;       /* gris charbon chaud */
+  --titre: #4A2545;       /* aubergine */
+  --accent: #C0623D;      /* terracotta */
+  --sauge: #8C9C7E;       /* vert sauge */
+  --pale: #EFE8DD;        /* sable clair */
+}
+
+/* ====== BASE ====== */
+body {
+  background-color: var(--fond);
+  color: var(--texte);
+  font-family: -apple-system, "Helvetica Neue", "Segoe UI", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.75;
+}
+
+.main-container {
+  max-width: 900px;
+}
+
+/* ====== TITRES ====== */
+h1.title {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: var(--titre);
+  letter-spacing: -0.5px;
+  margin-top: 2rem;
+  padding-bottom: 0.6rem;
+  border-bottom: 4px solid var(--accent);
+}
+
+.author, .date {
+  color: var(--sauge);
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+h1 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--titre);
+  margin-top: 3rem;
+  padding-left: 14px;
+  border-left: 6px solid var(--accent);
+}
+
+h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--accent);
+  margin-top: 2rem;
+}
+
+h3 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--sauge);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* ====== TEXTE ====== */
+strong { color: var(--titre); }
+
+em { color: #6b6264; }
+
+a { color: var(--accent); text-decoration: none; border-bottom: 1px solid var(--accent); }
+a:hover { color: var(--titre); border-bottom-color: var(--titre); }
+
+ul li::marker { color: var(--accent); }
+
+blockquote {
+  border-left: 4px solid var(--sauge);
+  background: var(--pale);
+  padding: 10px 20px;
+  font-size: 1rem;
+  color: var(--texte);
+}
+
+/* ====== CODE ====== */
+pre, pre code {
+  background-color: var(--pale);
+  border: none;
+  border-left: 4px solid var(--sauge);
+  border-radius: 6px;
+  color: var(--texte);
+  font-size: 0.9rem;
+}
+
+code {
+  background-color: var(--pale);
+  color: var(--accent);
+  padding: 2px 5px;
+  border-radius: 4px;
+}
+
+/* ====== TABLEAUX ====== */
+table {
+  border-collapse: collapse;
+  margin: 1.5rem 0;
+}
+th {
+  background-color: var(--titre);
+  color: white;
+  padding: 10px 14px;
+}
+td {
+  padding: 8px 14px;
+  border-bottom: 1px solid var(--pale);
+}
+
+/* ====== TABLE DES MATIÈRES (à gauche) ====== */
+#TOC .list-group-item {
+  background-color: transparent;
+  color: var(--texte);
+  border: none;
+  border-left: 3px solid var(--pale);
+  border-radius: 0;
+  font-size: 0.9rem;
+}
+#TOC .list-group-item:hover {
+  background-color: var(--pale);
+  color: var(--titre);
+}
+#TOC .list-group-item.active,
+#TOC .list-group-item.active:hover,
+#TOC .list-group-item.active:focus {
+  background-color: var(--pale);
+  color: var(--titre);
+  font-weight: 700;
+  border-left: 3px solid var(--accent);
+}
