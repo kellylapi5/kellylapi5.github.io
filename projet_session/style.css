@@ -70,7 +70,7 @@ h3 {
 /* ====== TEXTE ====== */
 strong { color: var(--titre); }
 
-em { color: #6b6264; }
+em { color: inherit; }
 
 a { color: var(--accent); text-decoration: none; border-bottom: 1px solid var(--accent); }
 a:hover { color: var(--titre); border-bottom-color: var(--titre); }
@@ -138,3 +138,26 @@ td {
   font-weight: 700;
   border-left: 3px solid var(--accent);
 }
+/* ====== PARAGRAPHES : noir, justifié ====== */
+p, li {
+  color: #000000;
+  font-style: normal;
+  text-align: justify;
+  hyphens: auto;
+}
+h3 {
+  display: inline-block;
+  font-family: -apple-system, "Helvetica Neue", "Segoe UI", Arial, sans-serif;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: #ffffff;
+  background-color: var(--sauge);
+  padding: 5px 16px;
+  border: none;
+  border-radius: 20px;
+  margin-top: 2rem;
+  margin-bottom: 0.4rem;
+}
+li { margin-bottom: 0.8rem; }

@@ -1,7 +1,6 @@
 ---
-title: "Projet de session"
+title: "Projet de recherche"
 author: "Kelly-Ann Lapierre"
-date: "`r format(Sys.Date(), '%d %B %Y')`"
 output:
   html_document:
     theme: cosmo
@@ -9,91 +8,249 @@ output:
     toc: true
     toc_float: true
     highlight: null
+
 ---
 
 ```{r setup, include=FALSE}
-knitr::opts_chunk$set(echo = TRUE, message = FALSE, warning = FALSE)
+knitr::opts_chunk$set(echo = FALSE, message = FALSE, warning = FALSE)
 # library(tidyverse)  # à activer quand tu en auras besoin
 ```
 
 # Introduction
 
-*Une ou deux phrases pour présenter le thème général de ton projet.*
+L'objectif du projet de recherche ci-présent est la familiarisation avec différents types d'outils numériques. Pour cela, je conduirai une recherche sur la prévalence de l'insécurité alimentaire des ménages dont le chef s'identifie comme *campesino* en Colombie en 2025. Il s'agira de comparer la prévalence de l'insécurité alimentaire pour ces ménages et les autres ménages. L'identité *campesino* fait référence à un groupe social ayant une identité historique associée à la production agricole familiale et dont les membres vivent majoritairement en milieu rural. C'est une identité formellement reconnue par le gouvernement colombien depuis 2023 afin d'assurer un meilleur accès aux terres et une plus grande reconnaissance de leurs droits. Cette recherche servira de base pour mon essai que je poursuivrai à la session d'hiver 2027 dans le cadre de la maîtrise en études internationales. 
+
+
 
 # 1. Question de recherche et hypothèse
 
 ## Question de recherche
 
-*Ta question, formulée clairement.*
+Comment la prévalence de l'insécurité alimentaire varie-t-elle entre les ménages dont le chef s'identifie au statut de *campesino* et les autres ménages en Colombie?
 
 ## Revue de la littérature
 
-*Résume en quelques paragraphes ce que disent 3 à 5 articles scientifiques en lien avec ta question.
-Cite tes sources (auteur, année).*
+Le consensus émergeant de la littérature est qu'il y a une forte prévalence de l'insécurité alimentaire chez les ménages vivant en régions rurales de la Colombie, en comparaison avec les ménages vivant dans des centres urbains (Sanchez-Céspedes et al., 2022) (Sansón-Rosas et al., 2021). Les petits producteurs agricoles pratiquant la tradition de l'agriculture familiale sont particulièrement touchés en raison de facteurs structurels les rendant plus vulnérables, tels qu'un faible accès au crédit, la rareté des terres, et un faible accès à l'assistance technique et logistique (Sansón-Rosas et al., 2021). Les femmes productrices le sont d'autant plus en raison de leur stigmatisation au sein de la société colombienne (Sanchez-Céspedes et al., 2022). Les études se concentrent particulièrement sur les déterminants de la prépondérence de l'insécurité alimentaire en milieu rural. Pour certaines études, ce sont les facteurs socio-économiques qui sont le plus déterminants, à savoir la taille du ménage, le revenu du ménage, et l'accès à l'éducation des membres du ménage (Pertuz-Guzmán et al., 2024) (Hackett et al., 2009) (Mazenda, 2026). D'autres auteurs s'attardent plutôt sur la situation sécuritaire instable résultant des conflits armés ou des changements climatiques pour expliquer la vulnérabilité particulière des producteurs agricoles ruraux à l'insécurité alimentaire (Rueda Gil et al., 2026). Une autre parcelle de la littérature se concentre sur les modes d'adaption face aux chocs entraînant potentiellement une insécurité alimentaire, et démontrent que la faible autoproduction des producteurs agricoles ruraux est un déterminant structurant (Hernández et al., 2022).
 
 ## Hypothèse
 
-*Ton hypothèse, dérivée de la revue de littérature : ce que tu t'attends à observer et pourquoi.*
+Somme toute, bien que la littérature dresse un portrait plutôt exhaustif de la prévalence de l'insécurité alimentaire en milieu rural, et particulièrement chez les producteurs agricoles, une zone d'ombre persiste en ce qui concerne les ménages dont le chef s'identifie comme *campesino*. Comme mentionné dans l'introduction, ce groupe possède pourtant des attributs distincts des producteurs agricoles dans leur ensemble, représentant un groupe social ayant une identité à part entière. La littérature nous porterait à croire que comme, bien souvent, ils pratiquent l'agriculture et vivent en milieux ruraux, ils seraient vulnérables au même titre que tous les producteurs agricoles colombiens. Cependant, leur statut politique particulier, ainsi que leur histoire particulière de groupe opprimé, particulièrement affecté par les inégalités et les conflits localisés, justifie que l'on s'intéresse à leur statut particulier. En ce sens, l'hypothèse qui sera testé est la suivante:
+
+**H1: Les ménages dont le chef de famille s'identifie comme *campesino* auront un taux d'insécurité alimentaire plus élevé que les autres ménages colombiens.**
 
 ## Outils utilisés
 
-*Pour chaque outil (Google Scholar, Zotero, Elicit, etc.) :*
+Je détaillerai maintenant chaque outil numérique que j'ai utilisé dans ma démarche pour trouver ma question de recherche, pour effectuer la revue de la littérature, et finalement pour en dériver mon hypothèse. 
 
-- **Outil :**
-- **Pourquoi je l'ai choisi :**
-- **Comment je l'ai utilisé :** (trouver des articles, organiser les sources, etc.)
+### Claude
+
+- **Pourquoi je l'ai choisi :** Pour effectuer un brainstorm initial sur la question de recherche.
+- **Comment je l'ai utilisé :** Je savais déjà que je voulais travailler sur la question des campesino ayant déjà préalablement effectué des recherches pour mon essai, et vérifié les données qui étaient disponibles dans les bases de données du gouvernement colombien. J'avais de la difficulté à formuler ma question pour que ce ne soit pas une réponse en oui ou en non. J'ai seulement demandé à Claude de m'aider à trouver une formulation qui me permet d'obtenir une réponse qui n'est pas oui ou non.
+
+### Consensus
+
+- **Pourquoi je l'ai choisi :** Pour son interface claire et intuitive, ainsi que sa reconnaissance dans le champ des sciences humaines pour sortir des sources académiques revues par les pairs et citées. 
+- **Comment je l'ai utilisé :** J'ai tout simplement demandé ma question de recherche à Consensus et consulté les abstracts des sources sorties. J'ai conservé moi-même celles que je jugeais pertinente pour la présente recherche en éliminant celles très peu citées. J'ai aussi éliminé les articles en espagnol, ne maîtrisant pas cette langue. Ceci constitue une limite de ma recherche que j'appronfondirai dans la section discussion.
+
+### JSTOR
+
+- **Pourquoi je l'ai choisi :** Je l'ai choisi puisque Consensus ne sort parfois pas l'ensemble des sources dans un domaine précis. Je voulais naviguer les autres bibliothèques numériques pour m'assurer d'avoir un portrait exhaustif de la littérature sur mon champ d'étude.
+- **Comment je l'ai utilisé :** J'ai utilisé sa fonctionnalité de la recherche avancée en essayant plusieurs combinaisons de mots pour trouver des sources pertinentes. J'ai combiné, par exemple, les termes "small farmers" OU "peasants" OU "campesino" OU "smallholders" avec "food security" OU "food insecurity".
+
+### Google Scholar
+
+- **Pourquoi je l'ai choisi :** Un peu pour la même raison que JSTOR, je voulais m'assurer d'avoir un portrait exhaustif des sources sur le sujet. 
+- **Comment je l'ai utilisé :** Je l'ai utilisé de la même façon que JSTOR, soit en écrivant des termes portant sur mon sujet selon différentes combinaisons. Cet exercice a été satisfaisant comme j'ai constaté que la plupart des articles qui revenaient, donc les plus cités, étaient ceux sortis par Consensus.
+
+### Zotero
+
+- **Pourquoi je l'ai choisi :** Pour son efficacité et sa fiabilité pour conserver les sources et soutirer les éléments nécessaires pour faire les références. 
+- **Comment je l'ai utilisé :** Une fois les sources sélectionnées, je les ai toutes stockées dans Zotero afin de les avoir toutes au même endroit. Ceci m'a permet de naviguer rapidement entre les différentes sources lorsqu'il était temps de rédiger la partie revue de la littérature. J'ai également fait les références bibliographiques avec Zotero. 
+
 
 # 2. Collecte de données
 
 ## Outil choisi
 
-*Présente l'outil (Factiva, Eureka, questionnaire en ligne, base de données ouverte, etc.).*
+J'ai collecté mes données à partir d'une base de données ouverte issue du Web. Cette base de données est toutefois fiable puisqu'elle a été faite par le département national des statistiques du gouvernement colombien (DANE), une instance officielle. Le DANE offre une multitude de bases de données sur l'alimentation et l'agriculture, mais j'ai décidé de garder celle intitulée *Food insecurity based on the FIES scale* comme les données sont récentes et régulièrement revisitées. De plus, cette base de données, sous forme de document Excel, est très riche, avec 20 pages de données, ce qui me laissait beaucoup d'espace pour être créative dans la mise en relation de celles-ci. Bien entendu, j'ai conservé cette base de données puisque en naviguant, j'ai constaté qu'il y avait une section sur les ménages s'autoidentifiant comme *campesino*, donc ce qui nous intéresse en la matière. Cette base de données est également très pertinente, comme elle est basée sur l'échelle FIES, qui est un outil de la FAO pour mesurer l'insécurité alimentaire par la quantité et la qualité de l'alimentation, et mesure efficacement l'insécurité alimentaire au niveau des ménages.
 
 ## Démarche de collecte
 
-*Explique étape par étape comment tu as collecté tes données : mots-clés, filtres, période,
-nombre de réponses ou de documents obtenus, etc.*
+Ma démarche de collecte commence avec des discussions avec ma superviseure d'essai et un de ses étudiants au doctorat avec qui elle m'a mis en contact, qui est Colombien. Ma superviseure m'a dit que pour elle, avant de cibler une question de recherche dans un contexte académique, il est bien de commencer par sonder le terrain, à savoir regarder les données qui sont disponibles. Ceci nous permet de voir qu'est-ce qu'il est possible de faire et dans quelle échelle de temps on souhaite travailler. Ensuite, elle m'a référé à son étudiant au doctorat qui a travaillé sur la Colombie auparavant pour qu'il me résume quel genre de données sont disponibles sur le Web. Ce dernier m'a mentionné que le site du DANE est particulièrement pertinent à cet effet, comme ils produisent des bases de données régulièrement sur les sujets de l'alimentation et de l'agriculture. 
 
-```{r donnees, eval=FALSE}
-# Si tes données sont dans un fichier CSV placé dans projet_session :
-# donnees <- read.csv("donnees.csv")
-# head(donnees)
-```
+J'ai donc par la suite navigué sur la page Web du DANE, cliqué sur l'onglet statistiques par thème, cliqué sur *health* puis j'ai ensuite trouvé la page du *Food insecurity based on the FIES scale*. Il faut savoir que cela ne s'est pas fait aussi facilement. J'ai cliqué sur plusieurs onglets, et consulté plusieurs bases de données avant de trouver celle-ci. Au sein de la page *Food insecurity based on the FIES scale*, il y a un fichier Excel qui regroupe les tableaux de résultats publiés pour 2025, qui se nomme *Exhibit*. C'est cette page Excel que j'ai téléchargée, et dans laquelle j'ai puisé les données. Ce sont donc des données agrégées, ce qui pourrait constituer une limite pour ce travail, les données brutes étant des micro-données de l'ECV (*Encuesta Nacional de Calidad de Vida*). Les données sont de 2025, et ont été publiées le 21 mai 2026. J'ai fait le choix éditorial d'y aller avec les données agrégées sous forme de tableaux Excel dans le cadre du travail ci-présent, comme je ne conduis pas une recherche au complet pour l'instant. Pour intégrer ces données à mon projet, j'ai téléchargé le fichier Excel, que j'ai téléchargé dans le dossier projet_session sous le nom de anex-FIES-2025.xlsx, puis lu avec R (package readxl).
+
 
 # 3. Analyse et visualisation des données
 
 ## Outil utilisé
 
-*Présente l'outil (R, Excel, Python, Tableau, etc.) et pourquoi tu l'as choisi.*
+Pour cette étape, j'ai utilisé le langage de programmation R dans Positron. J'ai utilisé quatre packages, à savoir readxl pour lire la base de données Excel, dplyr et tidyr pour réorganiser et nettoyer les tableaux, puis finalement ggplot2 pour faire les graphiques. J'ai choisi ces outils comme nous avons appris à les utiliser dans le cours, et qu'ils répondent aux critères de sélection des outils que nous avons vu en classe. J'en parlerai davantage dans la section discussion. J'ai utilisé R dans un document R Markdown pour combiner texte, code et résultat, et qui génère la page Web.
 
 ## Démarche d'analyse
 
-*Explique ce que tu as fait avec les données.*
+### Importer seulement la partie utile du fichier
 
-```{r analyse, eval=FALSE}
-# Exemple de graphique simple :
-# hist(donnees$ma_variable, main = "Titre", xlab = "Ma variable")
+N'étant pas encore très familière avec l'utilisation de R, surtout dans un document R Markdown, j'ai demandé de l'aide à Claude à certaines étapes. Je ne savais pas qu'il était contre-productif d'importer l'ensemble du fichier Excel, et qu'il était mieux de seulement importer les parties qui nous intéressent en la matière. J'ai appris que la lecture automatique par R est impossible lorsqu'il y a des cellules fusionnées et des en-têtes sur plusieurs lignes. Bref, j'ai compris, après avoir demandé à Claude, qu'il est préférable de demander à R avec le package readxl de seulement lire la feuille portant sur les *campesino* et de préciser les cellules. J'ai donc indiqué à R de lire uniquement la feuille *Cuadro 13* et les cellules A13 à I15. J'ai demandé à Claude de m'aider à faire les codes exactes, n'étant toujours pas parfaitement à l'aise pour le faire moi-même.
+
+### Transformer le tableau
+
+Les données dans la feuille Excel ne sont pas très claires, et leur mise en relation ne permet pas une bonne vulgarisation et compréhension des résultats. Les groupes *campesino* et non *campesino* sont côte à côte, et sur une seule ligne par zone. J'ai donc demandé à Claude de transformer le tableau pour intégrer une ligne par combinaison zone x groupe, pour être plus facilement codé par R pour les étapes subséquentes. Avec la fonction pivot_longer, Claude m'a préparé un code pour faire passer le tableau d'un format large à un format long.
+
+### Nettoyer les étiquettes
+
+J'ai remplacé les termes en espagnol par des étiquettes en français. Ainsi, *cabecera* devient villes, et *centros poblados y rural disperso* devient rural. J'ai demandé à Claude de fixer l'ordre d'affichage.
+
+### Produire un tableau
+
+Le résultat de cette démarche est un tableau de six lignes avec un intervalle de confiance de 95% pour chaque groupe, que ce soit au total, en ville, ou en milieu rural. 
+
+### Produire un graphique
+
+À l'aide du package ggplot2, la prochaine étape était de produire un graphique pour mieux visualiser ces données. J'ai fait de mon mieux pour coder à partir de ce que j'ai appris dans les Datacamps et dans le cours, mais j'ai demandé à Claude de m'aider pour les éléments plus techniques et esthétiques. Le graphique produit une barre par groupe et par zone ainsi qu'une barre permettant de visualiser l'intervalle de confiance. La variable dépendante est la prévalence de l'insécurité alimentaire modérée ou grave en pourcentage des ménages. La variable indépendante est l'identification du chef du ménage au statut de *campesino* conjugué à la zone d'habitation. Le code permet également l'inscription du pourcentage précis au-dessus de chaque barre, ainsi de changer la couleur selon l'appartenance ou non au groupe *campesino*. J'ai choisi un graphique à barre puisque je considère qu'il s'agit du meilleur modèle pour voir la variation entre divers groupes. Par soucis de transparence, il m'importe de mentionner que le code a été développé avec l'aide de Claude, et que de mon côté je l'ai relu et exécuté dans Positron. 
+
+## Visualisation des données
+
+```{r preparation, include=FALSE}
+library(readxl)
+library(dplyr)
+library(tidyr)
+library(ggplot2)
+
+
+brut <- read_excel("anex-FIES-2025.xlsx", sheet = "Cuadro 13",
+                   range = "A13:I15", col_names = FALSE)
+
+colnames(brut) <- c("dominio", "zone", "hogares",
+                    "camp_pct", "camp_inf", "camp_sup",
+                    "non_pct",  "non_inf",  "non_sup")
+
+donnees <- brut |>
+  select(-dominio, -hogares) |>
+  pivot_longer(-zone,
+               names_to  = c("groupe", ".value"),
+               names_sep = "_") |>
+  mutate(
+    zone = recode(zone,
+                  "Total"                             = "Total national",
+                  "Cabecera"                          = "Villes (cabeceras)",
+                  "Centros poblados y rural disperso" = "Rural"),
+    zone = factor(zone, levels = c("Total national", "Villes (cabeceras)", "Rural")),
+    groupe = recode(groupe,
+                    "camp" = "Chef de ménage campesino/a",
+                    "non"  = "Chef de ménage non campesino/a")
+  )
+```
+
+```{r tableau}
+knitr::kable(
+  donnees,
+  digits = 1,
+  col.names = c(
+    "Zone",
+    "Groupe",
+    "Prévalence (%)",
+    "Limite inf. (%)",
+    "Limite sup. (%)"
+  ),
+  caption = "Prévalence de l'insécurité alimentaire selon la zone et le groupe, Colombie, 2025"
+)
+
+```{r graphique, fig.width=8, fig.height=5, fig.alt="Prévalence de l'insécurité alimentaire selon l'identification campesina du chef de ménage"}
+ggplot(donnees, aes(x = zone, y = pct, fill = groupe)) +
+  geom_col(position = position_dodge(width = 0.8), width = 0.7) +
+  geom_errorbar(aes(ymin = inf, ymax = sup),
+                position = position_dodge(width = 0.8),
+                width = 0.2, colour = "#2E2A2B") +
+  geom_text(aes(label = paste0(round(pct, 1), " %")),
+            position = position_dodge(width = 0.8),
+            vjust = -1.8, size = 3.5, colour = "#2E2A2B") +
+  scale_fill_manual(values = c("Chef de ménage campesino/a"     = "#C0623D",
+                               "Chef de ménage non campesino/a" = "#8C9C7E")) +
+  scale_y_continuous(limits = c(0, 40), expand = c(0, 0)) +
+  labs(title = "Insécurité alimentaire modérée ou grave, Colombie, 2025",
+       subtitle = "Selon l'identification campesina du chef de ménage (intervalles de confiance à 95 %)",
+       x = NULL, y = "Prévalence (% des ménages)", fill = NULL,
+       caption = "Source : DANE, Encuesta Nacional de Calidad de Vida (ECV), Cuadro 13") +
+  theme_minimal(base_size = 13) +
+  theme(legend.position = "bottom",
+        plot.title = element_text(face = "bold", colour = "#4A2545"),
+        panel.grid.major.x = element_blank(),
+        plot.background  = element_rect(fill = "#FAF6F0", colour = NA),
+        panel.background = element_rect(fill = "#FAF6F0", colour = NA))
 ```
 
 ## Résultats
 
-*Décris ce que montrent tes résultats ou tes graphiques, et dis s'ils appuient ton hypothèse.*
+Les résultats semblent appuyer l'hypothèse. En effet, au niveau national, l'insécurité alimentaire est bien plus élevée dans les ménages où le chef s'identifie comme *campesino* que chez les autres. En effet, les taux d'insécurité alimentaire modérée ou grave sont de 30,6% contre 17,3% respectivement.
+
+De façon générale, les données indiquent que la prévalence de l'insécurité alimentaire est moins élevée au sein des villes, avec 27,5% des ménages *campesino* contre 16,6% des autres ménages. Encore une fois, les ménages *campesino* sont plus touchés par l'insécurité alimentaire. 
+
+Finalement, en milieu rural, la différence entre les ménages est moins grande, comme l'insécurité alimentaire est plus élevée pour tous en milieu rural, tel que démontré au sein de la revue de la littérature. Un écart persiste toujours entre les ménages *campesino* et les autres, avec des pourcentages de 32,4% et de 27,4% respectivement.
+
+Les barres d'erreur nous permettent de représenter l'incertitude ou la confiance que nous pouvons avoir vis-à-vis les données représentées. Dans notre cas, les barres d'erreur sont relativement petites, ce qui indique une faible variabilité autour des données. Les barres d'erreur des deux groupes ne se chevauchent pas, ce qui signifie que les résultats pourraient être statistiquement significatifs. Cependant, il est impossible de conclure cela hors de tout doute, il faudrait effectuer un test statistique plus approfondi. Dans le cadre de ce travail, les résultats portent à confirmer l'hypothèse. 
 
 # 4. Discussion
 
-*Explique tes choix d'outils en fonction de tes valeurs, de tes besoins et des critères vus en classe.*
+## Limites 
 
-- **Accessibilité :**
-- **Communauté d'utilisateurs :**
-- **Popularité dans mon domaine :**
-- **Compatibilité avec d'autres outils :**
-- **Transparence et réplicabilité :**
-- **Adaptabilité et flexibilité :**
+Il est important de garder en tête que ce projet de recherche reste très en surface, et que pour en soutirer des résultats certains, il faudrait produire une analyse statistique plus approfondie. Mon travail comporte plusieurs limites. D'abord, je ne maîtrise pas l'espagnol couramment. Ainsi, des références académiques ont été écartées puisque je ne voulais pas déformer la pensée des auteurs en traduisant mal le contenu. Il y a donc un certain angle mort au sein de ma revue de la littérature. Quiconque souhaite pousser cette recherche plus loin devra soit avoir une excellente maîtrise de l'espagnol, soit travailler avec quelqu'un qui le parle couramment. 
 
-## Limites et conclusion
+Une autre limite est le fait que les données avec lesquelles j'ai travaillées sont agrégées, ce ne sont pas des données brutes. Ainsi, un certain travail de filtrage a été réalisé en préalable. Cependant, dans le cadre d'un travail plus en surface comme celui-ci, le fait qu'elles soient agrégées constituait en soi un avantage, puisque cela me sauvait énormément de temps. Je pouvais comprendre plus facilement les données et ne pas me perdre dans l'utilisation des packages R lors de la visualisation. De plus, une autre limite serait le fait que je reste une débutante quant à mon utilisation de R et R Markdown, je n'ai donc pas effectué des codes complexes pour la visualisation. J'ai également dû demander de l'assistance à Claude pour produire le code du graphique, et lui demander de m'expliquer certaines lignes du code que je ne comprenais pas. Il était important pour moi de bien comprendre l'ensemble du code réalisé, pour m'assurer que cette recherche soit réellement transparente et réplicable.  
 
-*Ce qui a bien fonctionné, ce que tu ferais autrement, et une phrase de conclusion.*
+## Choix éditorial des outils
+
+Voici une liste exhaustive des outils utilisés à chaque étape du cycle de la recherche :
+
+- **Question** : Claude
+
+- **Théorie** : Consensus, Google Scholar, JSTOR, Zotero
+
+- **Hypothèse** : Mon cerveau !
+
+- **Méthodologie** : Base de données ouverte du DANE sur le Web, R (readxl, dplyr, tidyr), Positron, Claude (pour m'aider à comprendre certaines lignes de code)
+
+- **Résultats** : R (ggplot2), Positron
+
+- **Conclusion** : Mon cerveau pour la discussion, Zotero pour les références
+
+
+Pourquoi avoir choisi les outils ci-haut? 
+
+- **Claude** : J'ai utilisé Claude surtout puisque j'avais besoin d'assistance dans ma compréhension de certains codes. N'étant toujours pas une experte du codage, j'avais besoin d'aide pour faire certains codes, mais je voulais surtout m'assurer de bien comprendre l'ensemble des lignes codées par soucis de transparence et de réplicabilité de la recherche. Claude est également accessible: je n'ai pas d'abonnement payant, et j'ai pu l'utiliser pour m'assister sans problème. Il est très facilement compatible avec d'autres outils comme j'ai pu l'utiliser dans Positron. Cet outil est populaire en sciences sociales, il existe une grande communauté d'utilisateurs et il est très adaptable en fonction de nos besoins. Toutefois, sa grande lacune reste la transparence et la réplicabilité, puisque ses réponses peuvent changer à chaque demande, et entre chaque utilisateur. De plus, je vis toujours un certain dilemme éthique avant chaque utilisation de l'intelligence artificielle. J'aime faire l'ensemble de mes projets de recherche moi-même, sans l'utilisation de l'IA. C'était presque impossible dans le cas actuel, comme je ne suis pas une codeuse professionnelle encore. Je garde toujours en tête l'utilisation d'eau et d'énergie venant de Claude, ainsi que les enjeux de propriété intellectuelle. 
+
+- **Consensus** : J'ai utilisé Consensus dans ma revue de la littérature en raison de sa fiabilité. Les références que cet outil soutire sont fiables, et nous avons accès à une échelle de confiance en fonction du nombre de citations et de la revue scientifique dans lequel l'article est publié. C'est un bon outil pour débuter sa revue de la littérature comme il nous donne un bon corpus en fonction de notre question de recherche. C'est un outil accessible comme nous y avons accès gratuitement avec un abonnement institutionnel, qu'il existe une grande communautés d'utilisateurs, et que c'est très populaire dans le champ des sciences sociales. Je dirais également que cet outil est compatible avec d'autres outils, puisque je pouvais compléter les références avec d'autres outils de gestion de la littérature, comme JSTOR et Google Scholar. De plus, je pouvais prendre Zotero directement pour faire les références des articles dans Consensus. Je dirais que cet outil n'est pas totalement transparent et réplicable, puisqu'il suffit de changer quelque peu la question demandée pour que les résultats soient différents. Toutefois, comme ma question de recherche figure dans mon travail, un autre chercheur pourrait la demander à Consensus et obtenir les mêmes résultats que moi.
+
+- **Google Scholar** : J'ai utilisé Google Scholar pour compléter mon corpus de sources académiques, comme je ne suis pas à l'aise de me baser uniquement sur les sources sorties par Consensus. Je préfère naviguer les bibliothèques numériques par moi-même également, pour voir qui sont les auteurs importants dans le domaine, et comment dialoguent-ils entre eux. Google Scholar est un outil accessible, comme tous y ont accès gratuitement, même sans abonnement institutionnel. La communauté d'utilisateurs est énorme, et c'est un outil très populaire en sciences sociales. Je dirais que c'est un outil facilement compatible avec d'autres, comme il est facilement jumelable à Zotero pour les références. C'est un outil adaptable et flexible selon les requêtes du chercheur. Je dirais que comme Consensus, sa lacune principale réside dans sa transparence et sa réplicabilité. En effet, il suffit qu'on change un mot à la question ou à la requête pour que des sources différentes sortent. Je privilégie de façon générale d'autres outils comme JSTOR qui sont des OBNL, contraitement à Google Scholar qui appartient à une grosse entreprise à profit. Ceci est simplement une préférence éthique dans mon cas, mais pour les grosses recherches, je pense qu'il faut quand même consulter Google Scholar, comme une gamme énorme de sources académiques y sont disponibles.
+
+- **JSTOR** : J'ai utilisé JSTOR dans la même logique que Google Scholar lors de ma revue de la littérature, soit pour bâtir un corpus plus grand de sources académiques. JSTOR est un outil accessible gratuitement avec un abonnement institutionnel, ayant une grande communauté d'utilisateurs, et très populaire dans le champ des sciences sociales. Comme c'est une bibliothèque numérique spécifiquement créée pour les sciences sociales, je considère qu'elle est particulièrement pertinente dans le cadre de mes travaux. C'est un outil également facilement compatible avec Zotero. Je considère que sa lacune est également la transparence et la réplicabilité, et ce pour les mêmes raisons que Consensus et JSTOR. Toutefois, étant un OBNL visant la préservation et l'accès pour tous aux connaissances, je trouve qu'il est très éthique de privilégier cet outil à l'étape des revues littéraires.
+
+- **Zotero** : J'ai utilisé Zotero pour faire mes références. Une fois les articles scientifiques choisis, je les enregistrais dans Zotero, puis, une fois rendu au moment de faire les références, j'ai créé un dossier references.bib que j'ai importé sur Positron. J'ai par la suite copié collé la liste de références à la fin du travail. J'ai choisi cet outil comme je considère qu'il est très pratique, me sauve du temps pour faire mes références et est assez facile à comprendre et intuitif. C'est un outil accessible comme je l'utilise gratuitement, disposant d'une grande communauté d'utilisateurs et très populaire dans le domaine des sciences sociales. J'ai d'ailleurs pu consulter des forums de discussions pour savoir comment importer les références de Zotero à Positron, comme c'était la première fois que j'utilisais cet outil. J'ai constaté que c'est un outil facilement compatible, comme je l'ai utilisé avec toutes les bibliothèques numériques pour enregistrer les références, et ensuite avec Positron pour y mettre la liste des références. C'est un outil très flexible selon ce que l'on souhaite faire, et je considère qu'il est transparent comme son utilisation reste sensiblement la même peut importe qui l'utilise.
+
+- **Base de données du DANE** : Cette base de données constitue le corps même de mon projet de recherche. C'est un outil accessible, comme il est gratuit, et directement accessible sur le Web pour tous. Cependant, il faut quand même creuser dans le site Web du DANE pour le trouver. J'ai expliqué l'arborescence pour y arriver dans la section collecte de données par soucis de transparence et de réplicabilité. Cependant, comme ma recherche est très spécifique, je ne pense pas qu'une grande communauté d'utilisateurs existe pour cette base de données spécifiquement. Je ne pense pas non plus que ce soit une base de données particulièrement populaire dans mon champ. Toutefois, les bases de données du DANE dans le sens large, pas seulement celle utilisé dans notre cas, sont reconnues comme étant des sources rigoureuses et fiables, relevant du gouvernement colombien. Elles recensent des enquêtes nationales suivant un cadre très rigoureux, de là mon choix d'y aller avec ces données. Je considère que c'est une base de donnée plutôt compatible avec d'autres outils, comme j'ai pu la télécharger en format Excel, et ensuite la téléverser sur Positron et filter avec R pour utiliser seulement les données pertinentes et les visualiser par la suite. Je dois toutefois mentionner qu'il est un peu difficile de coder avec cette base de données en raisons de la présence importante de cellules fusionnées et d'en-têtes qui vont sur plusieurs lignes. Ce n'est pas non plus un outil facilement adaptable et flexible, mais je considère que c'est un outil très transparent et facilement réplicable comme les données restent les mêmes. 
+
+- **R (readxl, dplyr, tidyr, ggplot2)** : Il était clair pour moi que je voulais développer mes compétences en programmation du langage R dans le cadre de ce travail, de-là mon choix de l'utiliser. J'aime la philosophie derrière R, surtout le fait qu'il s'agit d'un logiciel libre avec un code à source ouvert. C'est accessible comme c'est gratuit, il existe une énorme communauté d'utilisateurs partageant leur expertise et leurs découvertes sur des forums, et l'outil bénéficie d'une grande popularité dans le champ des sciences sociales. Il est facilement compatible avec d'autres outils comme Positron, et ses packages ont permis d'effectuer différentes fonctionnalités comme la visualisation des données avec ggplot2. C'est un outil très transparent et réplicable compte tenu du fait qu'il s'agit d'un logiciel libre. Je considère également qu'il est très adaptable et flexible en raison des multiples packages, comme j'ai mentionné plus haut. Le package readxl m'a permis de lire les données du fichier Excel sur Positron. Les packages dplyr et tidyr m'ont permis de filter les données pour conserver uniquement celles qui sont pertinentes dans le cadre de cette recherche. Le package ggplot2 m'a permis de produire un code pour visualiser les données sous forme de graphiques, afin de mieux vulgariser les résultats.
+
+## En conclusion
+
+Les résultats préliminaires, soutirés de la base de donnée du DANE, portent à confirmer l'hypothèse. L'insécurité alimentaire serait plus prévalente chez les ménages dont le chef s'identifie comme *campesino*, en comparaison avec les autres ménages. L'analyse démontre que cette prévalence varie en fonction de la zone d'habitation, mais qu'elle reste toujours présente peu importe la zone. Les résultats restent préliminaires, et il est impossible pour le moment de vérifier s'ils sont statistiquement significatifs. Pour cela, il faudrait pousser l'analyse statistique plus loin.
+
+L'objectif de cette recherche était avant tout de me familiariser avec différents outils numériques de recherche. Je considère que j'ai accompli cet objectif, en utilisant divers outils pour la première fois, comme R Markdwon, Zotero et le langage de programmation R au sens large. J'ai essayé de donner le plus de détails possibles quant à ma démarche pour respecter les critères de la recherche, en particulier la transparence et la réplicabilité. Je garde en tête que les conclusions à tirer restent incertaines. 
+
 
 # Références
 
-*Liste de tes sources.*
+DANE - Food insecurity based on the FIES scale. (s. d.). Consulté 7 décembre 2026, à l’adresse https://www.dane.gov.co/index.php/estadisticas-por-tema/salud/escala-de-experiencia-de-inseguridad-alimentaria-fies
+
+Hackett M, Melgar-Quiñonez H, Alvarez MC (2009). Household food insecurity associated with stunting and underweight among preschool children in Antioquia, Colombia. *Rev Panam Salud Publica*, 25(6), 506-10. doi: 10.1590/s1020-49892009000600006. 
+
+Hernández, H. E., Gutiérrez, G. A., Gutiérrez-Montes, I., Suárez, J. C., Andrade, H. J., Bernal, A. P., Casanoves, F., & Flora, C. B. (2022). How Close Are We to Self-Provisioning? A Look at the Livelihood Strategies of Rural Households in the Southern Andean Region of Colombia. *Sustainability*, 14(5), 2504. https://doi.org/10.3390/su14052504
+
+Mazenda, A. (2026). Predicting Household Food Insecurity Through a Livelihood lens : A Machine Learning Approach in Rural Colombia. *Journal of International Development*, 38(5), 827‑840. https://doi.org/10.1002/jid.70092
+
+Pertuz-Guzmán, D. L., Chams-Chams, L. M., Valencia-Jiménez, N. N., Arrieta-Díaz, J., & Luna-Carrascal, J. (2025). Comprendiendo la inseguridad alimentaria en familias rurales : Un estudio de caso en Pueblo Nuevo (Córdoba, Colombia). *Atencion Primaria*, 57(4), 103109. https://doi.org/10.1016/j.aprim.2024.103109
+
+Sanchez-Céspedes, L. M., Suárez-Higuera, E. L., Soto-Rojas, V. E., Rosas-Vargas, L. J., & Castillo-Matamoros, S. E. D. (2022). Gender differences in the use of coping strategies to reduce food insecurity in Colombia. *Cadernos de Saúde Pública*, 38(8), e00252121. https://doi.org/10.1590/0102-311xen252121
+
+Sansón-Rosas, A. M., Bernal-Rivas, J., Kubow, S., Suarez-Molina, A., & Melgar-Quiñonez, H. (2021). Food insecurity and the double burden of malnutrition in Colombian rural households. *Public Health Nutrition*, 24(14), 4417‑4429. https://doi.org/10.1017/S1368980021002895
+
